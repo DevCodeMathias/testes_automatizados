@@ -1,0 +1,4 @@
+LINKS 
+
+youtube https://youtu.be/e7u6U7HLgMw
+azure boards https://dev.azure.com/Advinvestor/AdinvestorApp/_boards/board/t/AdinvestorApp%20Team/Epics
